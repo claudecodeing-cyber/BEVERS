@@ -41,3 +41,16 @@ We are exploring the release of selected reusable software components to support
 To create an innovative automotive simulation experience that brings virtual driving closer to real life.
 
 **BEVERS — Beyond Virtual Driving.**
+## Gameplay Screenshots
+
+A preview of BEVERS during active development.
+
+![BEVERS Screenshot 1](image_2026-12-24_09-14-39.jpg)
+
+![BEVERS Screenshot 2](image_2026-12-24_09-14-50.jpg)
+
+![BEVERS Screenshot 3](image_2026-12-24_09-15-04.jpg)
+
+![BEVERS Screenshot 4](image_2026-12-24_09-15-48.jpg)
+
+*Work in progress — visuals and gameplay are subject to improvement.*
